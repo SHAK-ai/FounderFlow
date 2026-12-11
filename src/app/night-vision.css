@@ -1,0 +1,219 @@
+html[data-theme="night"] {
+  color-scheme: dark;
+  --ink: #e6e9f2;
+  --muted: #a0aabc;
+  --line: #30394b;
+  --paper: #1d2432;
+  --surface: #171e2b;
+  --sidebar: #141b28;
+  --page-bg: #101722;
+  --input-bg: #111925;
+}
+
+html[data-theme="night"] body,
+html[data-theme="night"] .main,
+html[data-theme="night"] .sidebar,
+html[data-theme="night"] .topbar,
+html[data-theme="night"] .card,
+html[data-theme="night"] .btn,
+html[data-theme="night"] .input,
+html[data-theme="night"] .auth-wrap,
+html[data-theme="night"] .auth-card {
+  background-color: var(--page-bg);
+  color: var(--ink);
+}
+
+html[data-theme="night"] .sidebar,
+html[data-theme="night"] .card,
+html[data-theme="night"] .auth-card {
+  background-color: var(--surface);
+}
+
+html[data-theme="night"] .sidebar {
+  background-color: var(--sidebar);
+}
+
+html[data-theme="night"] .btn,
+html[data-theme="night"] .input {
+  border-color: var(--line);
+}
+
+html[data-theme="night"] .input {
+  background-color: var(--input-bg);
+}
+
+html[data-theme="night"] .btn:hover,
+html[data-theme="night"] .nav-link:hover,
+html[data-theme="night"] .nav-link.active {
+  background-color: #292842;
+  color: #d7d3ff;
+}
+
+html[data-theme="night"] .btn-primary,
+html[data-theme="night"] .brand-icon {
+  background-color: #6259e8;
+  color: #fff;
+}
+
+html[data-theme="night"] .hero {
+  background: #191d31;
+  border-color: #353451;
+}
+
+html[data-theme="night"] .hero p {
+  color: #a0aabc;
+}
+
+.night-vision-toggle {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 30;
+  box-shadow: 0 5px 18px #16203924;
+}
+
+@media (max-width: 600px) {
+  .night-vision-toggle {
+    right: 12px;
+    bottom: 12px;
+  }
+}
+
+.company-lookup {
+  margin-bottom: 22px;
+}
+
+.company-search-form {
+  align-items: stretch;
+}
+
+.company-search-form .input {
+  flex: 1;
+  min-width: 0;
+}
+
+.company-search-form .company-region {
+  flex: 0 1 170px;
+}
+
+.company-results {
+  display: grid;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.company-result {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 16px;
+  background: var(--surface);
+}
+
+.source-link,
+.manager-links a,
+.company-facts a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #655be8;
+  font-size: 11px;
+  text-decoration: none;
+}
+
+.company-facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+  font-size: 12px;
+}
+
+.company-facts span {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.company-facts b {
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: .5px;
+  text-transform: uppercase;
+}
+
+.company-leadership {
+  margin-top: 17px;
+  padding-top: 13px;
+  border-top: 1px solid var(--line);
+}
+
+.manager-row {
+  gap: 12px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.manager-links {
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+
+.research-links {
+  display: grid;
+  gap: 9px;
+}
+
+.research-link {
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+}
+
+.research-link > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #655be8;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.research-link .badge {
+  margin-left: 8px;
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+html[data-theme="night"] .company-result {
+  background: #131a27;
+}
+
+html[data-theme="night"] .research-link {
+  background: #131a27;
+}
+
+@media (max-width: 600px) {
+  .company-search-form {
+    flex-direction: column;
+  }
+
+  .company-search-form .btn {
+    width: 100%;
+  }
+
+  .company-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .manager-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
