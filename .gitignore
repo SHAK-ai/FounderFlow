@@ -7,3 +7,6 @@ drizzle/meta/
 
 .vercel
 .env*
+__pycache__/
+*.py[cod]
+*.tsbuildinfo
