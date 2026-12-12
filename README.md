@@ -2,6 +2,8 @@
 
 FounderFlow helps you discover and research startups, save records, and prepare personalized outreach. Startup data is user supplied; the app does not fabricate a directory.
 
+# Deployed URL:
+https://founderflow-shak-ai.vercel.app/
 ## Run locally
 
 1. Install Node.js 20.9+ and run `npm install`.
